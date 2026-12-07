@@ -1,0 +1,18 @@
+# Lần 1 (exports/before): lỗi đã xác nhận theo từng tầng, mẫu số riêng, không cộng.
+# Nguồn: reports/before/issues.csv + qc/review_log.csv (20 confirmed, 2 false_positive, 2 lông mày c2r -> false_positive).
+layers:
+  # 1440 = 3 clip x 480 frame. Frame có ít nhất 1 lỗi đã xác nhận (hợp các đoạn):
+  # c1 gaze unknown không lý do 0-139 + 148-479 = 472; c3 eye aggregate 14, 30-32, 164-177 = 18;
+  # c3 yawn_event unknown không lý do 70-99 = 30; c3 eyes_closed_event unknown không lý do 217-246 = 30;
+  # c3 có review_reason nhưng thiếu can_review 127-135 = 9. Tổng 559.
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 559}
+  # 600 = 12 mặt x 50 điểm. Quy ước: lỗi cấu trúc (thiếu cụm / sai group) tính cả 50 điểm của mặt đó:
+  # c1 f00143 (BAD_GROUP) 50; c1r (thiếu 3 cụm + sai group) 50; c3 f00095, f00170, f00217, c3r (BAD_GROUP) 200. Tổng 300.
+  # c2r VISIBILITY_MIN x4 = false_positive (kính râm) -> 0.
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 300}
+  # 5 sự kiện = 4 sự kiện đã gán + 1 sự kiện bị bỏ sót (c1 468-479). Lỗi: c1 468-479 thiếu event;
+  # c3 15-29 event 15 frame < ngưỡng 16; c3 282-311 yawn_event=true nhưng mouth không phải yawn.
+  - {name: B_events, sample_n: 5, confirmed_errors: 3, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true
+review_complete: true

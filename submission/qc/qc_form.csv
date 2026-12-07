@@ -1,0 +1,55 @@
+﻿layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,,pass,,normalize after issues=0; check after 0 error,2A202603139,2026-12-07,68483fe04394
+A,A2,g01-c1,,pass,,"ngưỡng mắt theo §4.1; đồng thuận eye kappa 0.83 với bản độc lập, bất đồng đã phân xử",2A202603139,2026-12-07,68483fe04394
+A,A3,g01-c1,,n/a,,c1 không có kính/khẩu trang,2A202603139,2026-12-07,68483fe04394
+A,A4,g01-c1,,pass,,modality=synthetic_rgb trong clips.csv,2A202603139,2026-12-07,68483fe04394
+A,A5,g01-c1,,pass,UNKNOWN_NO_REASON-2e4ee33e64,đã sửa gaze unknown thiếu lý do; 468-479 có review_reason=partial_event + can_review,2A202603139,2026-12-07,68483fe04394
+A,A6,g01-c1,,pass,BAD_GROUP-2557fb768f,đã gộp group ảnh f00143; 3 ảnh đủ 7 cụm 50 điểm,2A202603139,2026-12-07,68483fe04394
+A,A7,g01-c1,,pass,,"đồng thuận landmark 149/150 điểm trong dung sai, NME 0.0075",2A202603139,2026-12-07,68483fe04394
+A,A8,g01-c1,,pass,,"driver_id=drv-g01, face_uid=g01-c1-drv; permission perm-synth-0001",2A202603139,2026-12-07,68483fe04394
+B,B1,g01-c1,,pass,,"event 18-33, 278-293, 468-479 nằm trong 0-479",2A202603139,2026-12-07,68483fe04394
+B,B2,g01-c1,,pass,,18-33 và 278-293 đều 16 frame >= ngưỡng,2A202603139,2026-12-07,68483fe04394
+B,B3,g01-c1,,pass,,"compare: start_err=0, end_err=0 với bản độc lập",2A202603139,2026-12-07,68483fe04394
+B,B4,g01-c1,,pass,EVENT_STATE_CONFLICT-1c4a06711c,đã thêm event 468-479 bị bỏ sót,2A202603139,2026-12-07,68483fe04394
+B,B5,g01-c1,,pass,,không có event cùng loại chồng nhau; đã Save và export lại,2A202603139,2026-12-07,68483fe04394
+B,B6,g01-c1,,pass,EVENT_DURATION-af1e991e14,"468-479 chạm cuối clip -> partial_event, pending",2A202603139,2026-12-07,68483fe04394
+B,B7,g01-c1,,pass,,exports/after khớp normalize/check after,2A202603139,2026-12-07,68483fe04394
+A,A6,g01-c1r,,pass,MISSING_POINT_ID-63d780c289,đã vẽ đủ 3 cụm thiếu (occluded/outside + lý do) và gộp group; VISIBILITY_MIN x3 = false_positive do mặt nghiêng,2A202603139,2026-12-07,68483fe04394
+A,A7,g01-c1r,,pass,,đã xem vị trí điểm trên ảnh; không so được với gold LaPa trước khi nộp,2A202603139,2026-12-07,68483fe04394
+A,A8,g01-c1r,,pass,,"đúng mặt ở tâm (336,348); giấy phép lapa-licence-teaching, không phát lại ảnh",2A202603139,2026-12-07,68483fe04394
+A,A1,g01-c2,,pass,,check after: 0 flag cho c2,2A202603139,2026-12-07,68483fe04394
+A,A2,g01-c2,,pass,,"ngưỡng mắt theo §4.1, không có flag",2A202603139,2026-12-07,68483fe04394
+A,A3,g01-c2,,n/a,,c2 không có kính/khẩu trang,2A202603139,2026-12-07,68483fe04394
+A,A4,g01-c2,,pass,,"modality=simulated_gray, không ghi là NIR",2A202603139,2026-12-07,68483fe04394
+A,A5,g01-c2,,pass,,không có unknown thiếu lý do,2A202603139,2026-12-07,68483fe04394
+A,A6,g01-c2,,pass,,"3 ảnh đủ 7 cụm 50 điểm, cùng group",2A202603139,2026-12-07,68483fe04394
+A,A7,g01-c2,,pass,,đã xem vị trí điểm trên CVAT,2A202603139,2026-12-07,68483fe04394
+A,A8,g01-c2,,pass,,driver_id=drv-g01; permission perm-synth-0001,2A202603139,2026-12-07,68483fe04394
+B,B1,g01-c2,,pass,,không có flag EVENT_RANGE,2A202603139,2026-12-07,68483fe04394
+B,B2,g01-c2,,pass,,không có flag EVENT_DURATION,2A202603139,2026-12-07,68483fe04394
+B,B3,g01-c2,,pass,,không có flag ranh giới,2A202603139,2026-12-07,68483fe04394
+B,B4,g01-c2,,pass,,không có EVENT_STATE_CONFLICT,2A202603139,2026-12-07,68483fe04394
+B,B5,g01-c2,,pass,,không có EVENT_OVERLAP,2A202603139,2026-12-07,68483fe04394
+B,B6,g01-c2,,pass,,không có EVENT_UNKNOWN,2A202603139,2026-12-07,68483fe04394
+B,B7,g01-c2,,pass,,exports/after khớp normalize/check after,2A202603139,2026-12-07,68483fe04394
+A,A6,g01-c2r,,pass,VISIBILITY_MIN-b4e10728cc,"VISIBILITY_MIN x4 = false_positive: mắt và lông mày sau kính râm, outside + sunglasses",2A202603139,2026-12-07,68483fe04394
+A,A7,g01-c2r,,pass,,đã xem vị trí điểm trên ảnh,2A202603139,2026-12-07,68483fe04394
+A,A8,g01-c2r,,pass,,"đúng mặt ở tâm (262,302), không gán người bên cạnh; giấy phép lapa-licence-teaching",2A202603139,2026-12-07,68483fe04394
+A,A1,g01-c3,,pass,,check after: 0 error,2A202603139,2026-12-07,68483fe04394
+A,A2,g01-c3,,pass,EYE_AGGREGATE_MISMATCH-dd90d744f2,đã sửa eye aggregate (half/half -> half; open/closed -> unknown+asymmetric),2A202603139,2026-12-07,68483fe04394
+A,A3,g01-c3,,pass,UNKNOWN_NO_REASON-fb4a0340f6,khẩu trang 70-99 và kính râm 217-246: unknown + review_reason=occlusion,2A202603139,2026-12-07,68483fe04394
+A,A4,g01-c3,,pass,,modality=synthetic_rgb,2A202603139,2026-12-07,68483fe04394
+A,A5,g01-c3,,pass,REVIEW_FLAG-f85cbfde0c,đã tích can_review cho đoạn blur 127-135,2A202603139,2026-12-07,68483fe04394
+A,A6,g01-c3,,pass,BAD_GROUP-eabaa8982c,đã gộp group 3 ảnh tổng hợp,2A202603139,2026-12-07,68483fe04394
+A,A7,g01-c3,,pass,,đã xem vị trí điểm trên CVAT,2A202603139,2026-12-07,68483fe04394
+A,A8,g01-c3,,pass,,driver_id=drv-g01; permission perm-synth-0001,2A202603139,2026-12-07,68483fe04394
+B,B1,g01-c3,,pass,,event nằm trong 0-479,2A202603139,2026-12-07,68483fe04394
+B,B2,g01-c3,,pass,EVENT_DURATION-61211d4d34,đã đặt false cho đoạn nhắm 15 frame (15-29),2A202603139,2026-12-07,68483fe04394
+B,B3,g01-c3,,pass,,không còn flag ranh giới,2A202603139,2026-12-07,68483fe04394
+B,B4,g01-c3,,pass,EVENT_STATE_CONFLICT-eda1d46204,đã sửa yawn_event mâu thuẫn mouth 282-311,2A202603139,2026-12-07,68483fe04394
+B,B5,g01-c3,,pass,,không có EVENT_OVERLAP,2A202603139,2026-12-07,68483fe04394
+B,B6,g01-c3,,pass,,unknown ở đoạn bị che có lý do occlusion,2A202603139,2026-12-07,68483fe04394
+B,B7,g01-c3,,pass,,exports/after khớp normalize/check after,2A202603139,2026-12-07,68483fe04394
+A,A6,g01-c3r,,pass,BAD_GROUP-51b7fc0c1d,đã gộp group,2A202603139,2026-12-07,68483fe04394
+A,A7,g01-c3r,,pass,,đã xem vị trí điểm trên ảnh,2A202603139,2026-12-07,68483fe04394
+A,A8,g01-c3r,,pass,,"đúng mặt ở tâm (343,394); giấy phép lapa-licence-teaching",2A202603139,2026-12-07,68483fe04394

@@ -1,0 +1,12 @@
+# Sau khi sửa (exports/after): check còn 0 error, 8 review đều là false_positive
+# (EVENT_DURATION-af1e991e14 partial cuối clip c1; VISIBILITY_MIN x3 c1r mặt nghiêng; VISIBILITY_MIN x4 c2r kính râm).
+# Nếu khi phân xử bất đồng c1 (diff_c1.py) reviewer kết luận bản của Giang sai ở frame/điểm nào mà CHƯA sửa,
+# cộng số đó vào confirmed_errors tương ứng trước khi chạy qc.
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  # 4 sự kiện trong bản after (normalize events=4), gồm 1 pending (c1 468-479).
+  - {name: B_events, sample_n: 4, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true        # đã phân xử bất đồng c1 giữa 2 người gán
+review_complete: true

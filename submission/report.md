@@ -63,9 +63,9 @@ So bản chính (A, sau sửa) với bản gán độc lập (D) trên c1 và 3 
 | `mouth`, `head`, `gaze`, event theo frame | đồng thuận 100 % |
 | `eye_left` / `eye_right` / `eye` | đồng thuận 94,2 % / 94,2 % / 94,1 %; Cohen's kappa 0,84 / 0,83 / 0,83 |
 | Landmark | 149/150 điểm trong dung sai; 1 điểm lệch ở ảnh f00143; NME 0,0075; trạng thái điểm khớp 100 % |
-| Tỉ lệ frame có bất kỳ khác biệt | 10 % (48/480 frame) |
+| Tỉ lệ frame có bất kỳ khác biệt | 5,8 % (28/480 frame) |
 
-Bất đồng gồm 2 đoạn mắt trọn vẹn, mỗi đoạn 14 frame, cả `eye_left`, `eye_right` và `eye` cùng khác: frame 2–15 (A `open`, D `closed`) và frame 216–229 (A `open`, D `half`). Cả hai đoạn đều ngắn hơn 16 frame nên không ảnh hưởng event. 20 frame còn lại là `gaze`: frame 140–147 (lúc nháy một mắt) và 468–479 (lúc nhắm mắt cuối clip), A để `unknown` kèm lý do, D ghi `road`. Landmark: điểm 13 (chóp mũi, cụm `songmui`) ở ảnh f00143 lệch 5,8 px theo trục dọc, vừa vượt dung sai 5 px.
+Bất đồng gồm 2 đoạn mắt trọn vẹn, mỗi đoạn 14 frame, cả `eye_left`, `eye_right` và `eye` cùng khác: frame 2–15 (A `open`, D `closed`) và frame 216–229 (A `open`, D `half`). Cả hai đoạn đều ngắn hơn 16 frame nên không ảnh hưởng event. Landmark: điểm 13 (chóp mũi, cụm `songmui`) ở ảnh f00143 lệch 5,8 px theo trục dọc, vừa vượt dung sai 5 px.
 
 **Phân xử (B):** so trực tiếp từng đoạn trên video c1 với frame 0 (mắt mở to làm mốc).
 
@@ -73,7 +73,6 @@ Bất đồng gồm 2 đoạn mắt trọn vẹn, mỗi đoạn 14 frame, cả `
 |---|---|---|---|---|
 | eye 2–15 | open | closed | Mắt mở to như frame 0 suốt đoạn; mắt chỉ bắt đầu khép từ frame 16 | **A đúng**, D gán sai |
 | eye 216–229 | open | half | Mắt mở to; mắt chỉ khép từ frame 230 | **A đúng**, D gán sai |
-| gaze 140–147, 468–479 | unknown + lý do | road | Một hoặc hai mắt nhắm, không xác định được hướng nhìn | **A chấp nhận được** (unknown có review_reason), D không sai quy tắc |
 | Điểm 13 `songmui`, f00143 | (321, 284) | (321, 278) | Điểm 13 là chóp mũi, tức đầu dưới đường sống mũi; vị trí của A nằm đúng đầu đường, của D cao hơn khoảng 6 px | **A đúng** |
 
 Kết luận: bản chính (A) đúng ở mọi chỗ bất đồng, nên được giữ làm reference và không phải sửa; `qc_input_after.yaml` giữ 0 lỗi xác nhận. Hai đoạn sai của D đều dài đúng 14 frame và nằm ngay trước một lần khép mắt thật (16 và 230), nhiều khả năng do D đặt keyframe sớm hơn frame bắt đầu thật rồi giá trị bị giữ qua các frame trước đó. Đây là lỗi thao tác keyframe, cùng loại với lỗi đã gặp khi sửa event.

@@ -6,10 +6,10 @@
       "exports": [
         "day21-g01-state-g01-c1.zip!annotations.xml"
       ],
-      "task_id": null,
+      "task_id": 27,
       "segments": [
         [
-          6,
+          27,
           0,
           479
         ]
@@ -98,12 +98,12 @@
   ],
   "tool": "dms_lab 1.1.0",
   "guideline_version": "dms-lab-v1.1",
-  "config": "E:\\AI\\K5-L2-Track2-DAY21-T054-DMS\\config\\lab.yaml",
+  "config": "/sessions/rcw-01nbc94ujfkfcpmqaegcbjyv/mnt/K5-L2-Track2-DAY21-T054-DMS/config/lab.yaml",
   "schema_sha256": {
     "taxonomy": "8479d7c145e683ff9c68848854a6c9dd02a03fb5d264261198bdc99b91d89ae4",
     "skeleton": "30bd53afe26e0d5a561c78eadfc644ae2260d55d114206274db8500d66629d52"
   },
-  "manifest_dir": "E:\\AI\\K5-L2-Track2-DAY21-T054-DMS\\data\\manifests",
+  "manifest_dir": "data/manifests",
   "manifest_sha256": {
     "clips.csv": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
     "frame_map.csv": "4dfaf2de2ee90d2b8f9766aaa50066b4665cc3c03f82cdcfa7cf00f6255bca8a",
@@ -148,11 +148,11 @@
     },
     {
       "source": "day21-g01-state-g01-c1.zip!annotations.xml",
-      "sha256": "ac3e69181ca2df745b634fa7eb5c0aa9832967d6d2c144a390d176757ca32e9f",
+      "sha256": "2038881bcb6391519596896bb1a72242057d9c0ee23304fd557b3db18a2c29ed",
       "kind": "video",
-      "task_id": null,
-      "job_id": 6,
-      "task_name": "",
+      "task_id": 27,
+      "job_id": null,
+      "task_name": "day21-g01-state-g01-c1",
       "frames": [
         0,
         479
@@ -186,7 +186,7 @@
   "counts": {
     "states": 1440,
     "events": 4,
-    "unknown": 8,
+    "unknown": 6,
     "landmarks": 600,
     "faces": 12
   },

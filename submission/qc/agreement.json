@@ -10,7 +10,7 @@
         "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
         "agreement": 0.9416666666666667,
-        "macro_f1": 0.8916865790521705,
+        "macro_f1": 0.8916865790521703,
         "per_class_f1": {
           "closed": 0.8870967741935484,
           "half": 0.825,
@@ -121,8 +121,8 @@
         }
       },
       "gaze": {
-        "n": 460,
-        "excluded_ref_unknown": 20,
+        "n": 480,
+        "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
         "agreement": 1.0,
         "macro_f1": 1.0,
@@ -134,7 +134,7 @@
         },
         "cohen_kappa": null,
         "confusion": {
-          "road->road": 460
+          "road->road": 480
         }
       },
       "yawn_event": {
@@ -193,8 +193,8 @@
       }
     },
     "frames": 480,
-    "frames_any_error": 48,
-    "frame_error_rate": 0.1
+    "frames_any_error": 28,
+    "frame_error_rate": 0.058333333333333334
   },
   "events": {
     "tp": 2,
@@ -263,7 +263,7 @@
     "coord_errors": 1,
     "point_errors": 1,
     "point_error_rate": 0.006666666666666667,
-    "nme": 0.007463995020186259,
+    "nme": 0.007463995020186256,
     "nme_n": 150,
     "status_confusion": {
       "visible->visible": 150

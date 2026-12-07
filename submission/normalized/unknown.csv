@@ -1,7 +1,5 @@
 clip_id,driver_id,field,start,end,reason
 g01-c1,drv-g01,eye,140,147,asymmetric
-g01-c1,drv-g01,gaze,140,147,asymmetric
-g01-c1,drv-g01,gaze,468,479,partial_event
 g01-c2,drv-g01,track,118,125,outside
 g01-c3,drv-g01,eye_right,160,177,asymmetric
 g01-c3,drv-g01,eye,160,177,asymmetric

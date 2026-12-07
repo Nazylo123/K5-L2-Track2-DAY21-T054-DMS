@@ -29,7 +29,7 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
-    "annotation_version": "08e8e6241a4d,249228670f8f,58de2a76d735,80982a642fa2,ac3e69181ca2,cf8482b46cdf",
+    "annotation_version": "08e8e6241a4d,2038881bcb63,249228670f8f,58de2a76d735,80982a642fa2,cf8482b46cdf",
     "by_modality": {
       "synthetic_rgb": 1,
       "n/a": 7
@@ -44,7 +44,7 @@
     "clips": 3,
     "state_frames": 1440,
     "state_frames_visible": 1432,
-    "state_frames_unknown_any": 38,
+    "state_frames_unknown_any": 26,
     "events": 4,
     "events_confirmed": 3,
     "events_pending": 1,
